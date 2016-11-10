@@ -9,4 +9,5 @@ This site provides an implementation of 3-D box intersection testing using CUDA 
 
 PBIG's requirement: CMake and CUDA-enabled devices.
 
+The technical details can refer to "[PBIG paper](http://dl.acm.org/citation.cfm?id=2499918)". 
 Feel free to contact the developer, if you encounter any problem.
